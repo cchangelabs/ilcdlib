@@ -53,9 +53,9 @@ lxml-stubs = { version = ">=0.4.0" }
 types-requests = { version = ">=2.1.0" }
 
 # Dev tools
-ruff = ">=0.17.7"
+ruff = ">=0.17.8"
 licenseheaders = ">=0.8"
-mypy = ">=2.4.1"
+mypy = ">=2.5.0"
 pre-commit = ">=4.7.0"
 commitizen = ">=4.20.1"
 
